@@ -132,6 +132,9 @@ The market displays a distinct structural duality:
 20. **[Big-AGI](https://github.com/enricoros/big-AGI)** [![GitHub_Stars](https://img.shields.io/github/stars/enricoros/big-AGI?style=social&color=white)](https://github.com/enricoros/big-AGI/stargazers)  
     Generative AI workspace for experts featuring multi-model "Beam" response comparison, voice interaction, persona workflows, and 800+ model integrations via BYOK.
 
+21. **[Orkas](https://github.com/Orkas-AI/Orkas)** [![GitHub_Stars](https://img.shields.io/github/stars/Orkas-AI/Orkas?style=social&color=white)](https://github.com/Orkas-AI/Orkas/stargazers)\
+    MIT-licensed desktop AI workspace for macOS and Windows. Organizes local project files and conversations and supports compatible local or hosted model providers. The public source-build guide describes how to configure a model provider.
+
 ---
 
 ## 🛠️ Complementary LLM Engines & Agent Frameworks
